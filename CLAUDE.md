@@ -6,7 +6,7 @@ O Claude Code carrega este arquivo automaticamente quando abre esta pasta. Ele r
 
 - Projeto Integrador de Ciência de Dados e Machine Learning do CEUB, em 3 semestres: PIM I (concluído em jun/2026), **PIM II (2º sem/2026, atual)** e PIM III (próximo).
 - Parceiro: Academia Equilíbrio e Movimento (Brasília). Os dados são reais, exportados do sistema de gestão: parcelas, catraca e transações de cartão.
-- Grupo: Pedro Rebello, Guilherme Mendes, Eduardo Barros e Gabriel Francisco.
+- Grupo: Pedro Rebello Borges de Barros, Guilherme Mendes Carlos, Eduardo Jamaledinne Barros e Gabriel Francisco Pires de Assis.
 - O PIM I fez um classificador de churn com o rótulo "≥1 parcela cancelada". O rótulo é inválido: 93,5% dos "positivos" continuam ativos. O código do PIM I não é reaproveitado.
 
 ## Onde estamos (29/10/2026)
@@ -111,4 +111,4 @@ O pitch e os slides são gerados a partir dos CSVs. **Os números escritos à m�
 - Gráficos em `relatorio/figuras.py` e tabelas em `relatorio/tabelas.py`. `relatorio/abnt/` é o padrão ABNT em Word (inclui o `padrao.py` do professor, que não deve ser alterado): não mexer sem motivo.
 - O GitHub Actions (`.github/workflows/render.yml`) gera o relatório a cada push e publica o artefato `relatorio-pdf`.
 - Os dados brutos continuam fora do repositório; a justificativa está em `dados/README.md` e na Metodologia do relatório.
-- Pendências da entrega: nomes completos dos integrantes na capa, endereço do repositório no Apêndice A e confirmação, com o professor, de que os dados agregados atendem ao item "dados no repositório".
+- Pendência da entrega: confirmar com o professor que os dados agregados atendem ao item "dados no repositório". Nomes completos na capa e endereço do repositório no Apêndice A já estão feitos.
