@@ -15,6 +15,5 @@ pyyaml<7
 pypdf>=4,<8
 
 # Opcional: gerar o PDF pelo Microsoft Word em vez do LibreOffice (Windows/macOS)
-# docx2pdf
 
 # Testes automáticos (pasta testes/): pip install pytest; depois, python -m pytest
